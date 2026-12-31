@@ -1,5 +1,6 @@
 'use client';
 
+import { usePathname } from 'next/navigation';
 import { LocaleProvider } from '@/contexts/LocaleContext';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
@@ -10,6 +11,13 @@ export default function FrLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const pathname = usePathname();
+  const isOhunRoute = pathname?.includes('/ohun');
+
+  if (isOhunRoute) {
+    return <LocaleProvider locale="fr">{children}</LocaleProvider>;
+  }
+
   return (
     <LocaleProvider locale="fr">
       <div className="theme-shell relative z-[1] flex min-h-screen flex-col theme-page">

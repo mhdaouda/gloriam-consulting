@@ -126,6 +126,10 @@ export function SiteIntro({ onComplete }: SiteIntroProps) {
 
   useEffect(() => {
     if (!mounted) return;
+    if (typeof window !== 'undefined' && window.location.pathname.includes('/ohun')) {
+      onComplete();
+      return;
+    }
     setLocale(getLocaleFromPath());
     try {
       if (sessionStorage.getItem(INTRO_KEY)) {

@@ -293,6 +293,21 @@
     "title": "Our Projects",
     "description": "Discover some of our flagship projects completed for our clients",
     "eyebrow": "Case studies",
+    "ohunFeatured": {
+      "badge": "Gloriam Product · Interactive Demo",
+      "status": "Phase 1 live",
+      "title": "Ohun",
+      "subtitle": "Record everything, verify everything, confirm everything — with peace of mind.",
+      "description": "A dedicated estate-transparency platform for both professionals (notaries, lawyers, estate managers) and independent families. Inventory assets, liabilities, and keepsakes, trace every distribution with proofs, and collect timestamped confirmations.",
+      "highlights": [
+        "3 interactive views: Professional, Family Organizer & Heir",
+        "Document proofs & traced confirmations / disputes",
+        "Timestamped audit trail exportable to JSON, CSV, or print",
+        "100% bilingual FR / EN — local demo data"
+      ],
+      "primaryCta": "Discover Ohun",
+      "secondaryCta": "Try the demo"
+    },
     "cta": {
       "title": "Have a similar project?",
       "description": "Contact us to discuss your project and find out how we can support you.",

@@ -308,6 +308,21 @@
     "title": "Nos Projets",
     "description": "Découvrez quelques-uns de nos projets phares réalisés pour nos clients",
     "eyebrow": "Réalisations",
+    "ohunFeatured": {
+      "badge": "Produit Gloriam · Démo interactive",
+      "status": "Phase 1 disponible",
+      "title": "Ohun",
+      "subtitle": "Tout recenser, tout justifier, tout confirmer — sereinement.",
+      "description": "Une plateforme dédiée à la transparence successorale pour les professionnels (notaires, avocats, gestionnaires) et les familles en autonomie. Inventoriez actifs, dettes et souvenirs, tracez chaque distribution avec preuves et recueillez des confirmations horodatées.",
+      "highlights": [
+        "3 vues interactives : Professionnel, Particulier Organisateur & Héritier",
+        "Preuves documentaires & confirmations / contestations tracées",
+        "Journal d'audit horodaté exportable (JSON, CSV, impression)",
+        "100 % bilingue FR / EN — données locales de démonstration"
+      ],
+      "primaryCta": "Découvrir Ohun",
+      "secondaryCta": "Essayer la démo"
+    },
     "cta": {
       "title": "Vous avez un projet similaire ?",
       "description": "Contactez-nous pour discuter de votre projet et découvrez comment nous pouvons vous accompagner.",
