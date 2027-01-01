@@ -531,7 +531,7 @@ export class LocalOhunRepository implements OhunRepository {
   async reviewProof(input: ReviewProofInput, actor: ActorContext): Promise<OhunWorkspaceState> {
     if (actor.role !== 'pro_owner' && actor.role !== 'family_owner') {
       throw new OhunRepositoryError(
-        'UNAUTHORIZED',
+        'UNAUTHORIZED_ROLE',
         'Only an organizer or professional can review a proof.'
       );
     }
