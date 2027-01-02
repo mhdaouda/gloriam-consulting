@@ -72,7 +72,7 @@ export function OhunDemoWorkspace() {
     <OhunShell activePage="demo">
       <div className="mx-auto max-w-7xl space-y-5 px-4 py-6 sm:px-6 sm:py-8">
         {/* Demo mode banner + Reset button */}
-        <div className="ohun-no-print flex flex-col gap-3 rounded-2xl border border-[var(--ohun-accent)]/35 bg-[var(--ohun-accent-soft)] px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between">
+        <div className="ohun-no-print flex flex-col gap-3 rounded-[2px] border border-[var(--ohun-border-strong)] border-l-4 border-l-[var(--ohun-accent)] bg-[var(--ohun-surface-muted)] px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-start gap-2.5 text-xs leading-relaxed text-[var(--ohun-text)]">
             <FaInfoCircle
               className="mt-0.5 h-4 w-4 shrink-0 text-[var(--ohun-accent)]"
@@ -141,9 +141,9 @@ export function OhunDemoWorkspace() {
               summary={ws.summary}
             />
 
-            {/* Tab navigation */}
+            {/* Tab navigation — archive folder tabs */}
             <div
-              className="ohun-no-print flex gap-1.5 overflow-x-auto rounded-2xl border border-[var(--ohun-border)] bg-[var(--ohun-surface)] p-1.5"
+              className="ohun-no-print flex items-end gap-1 overflow-x-auto border-b border-[var(--ohun-border-strong)] pt-1"
               role="tablist"
               aria-label="Ohun workspace sections"
             >
@@ -156,20 +156,21 @@ export function OhunDemoWorkspace() {
                     role="tab"
                     aria-selected={isActive}
                     onClick={() => setActiveTab(key)}
-                    className={`inline-flex shrink-0 items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
+                    className={`inline-flex shrink-0 items-center gap-2 rounded-t-[3px] border px-3.5 py-2.5 text-xs font-semibold transition sm:text-sm ${
                       isActive
-                        ? 'bg-[var(--ohun-primary)] text-[var(--ohun-primary-contrast)]'
-                        : 'text-[var(--ohun-text-muted)] hover:bg-[var(--ohun-surface-muted)] hover:text-[var(--ohun-text)]'
+                        ? 'border-[var(--ohun-border-strong)] border-b-[var(--ohun-surface)] bg-[var(--ohun-surface)] text-[var(--ohun-primary)] shadow-none'
+                        : 'border-transparent bg-[var(--ohun-surface-muted)]/60 text-[var(--ohun-text-muted)] hover:bg-[var(--ohun-surface-muted)] hover:text-[var(--ohun-text)]'
                     }`}
+                    style={isActive ? { marginBottom: '-1px' } : undefined}
                   >
                     <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden />
                     <span>{label}</span>
                     {typeof count === 'number' && (
                       <span
-                        className={`ohun-num rounded-full px-1.5 py-0.5 text-[10px] font-bold ${
+                        className={`ohun-num rounded-[2px] border px-1.5 py-0.5 text-[10px] font-bold ${
                           isActive
-                            ? 'bg-white/20 text-white'
-                            : 'bg-[var(--ohun-surface-muted)] text-[var(--ohun-text-soft)]'
+                            ? 'border-[var(--ohun-primary)]/40 text-[var(--ohun-primary)]'
+                            : 'border-[var(--ohun-border)] text-[var(--ohun-text-soft)]'
                         }`}
                       >
                         {count}

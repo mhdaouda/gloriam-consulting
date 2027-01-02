@@ -53,23 +53,23 @@ export function OhunShell({ activePage, children }: OhunShellProps) {
 
             <span className="hidden h-6 w-px bg-[var(--ohun-border)] md:block" aria-hidden />
 
-            <nav className="hidden items-center gap-1 md:flex" aria-label="Ohun">
+            <nav className="hidden items-center gap-2 md:flex" aria-label="Ohun">
               <Link
                 href={getLocalizedHref('landing')}
-                className={`rounded-lg px-3 py-1.5 text-sm font-medium transition ${
+                className={`rounded-[2px] border px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.1em] transition ${
                   activePage === 'landing'
-                    ? 'bg-[var(--ohun-primary-soft)] text-[var(--ohun-primary)]'
-                    : 'text-[var(--ohun-text-muted)] hover:bg-[var(--ohun-surface-muted)] hover:text-[var(--ohun-text)]'
+                    ? 'border-[var(--ohun-primary)] bg-[var(--ohun-primary-soft)] text-[var(--ohun-primary)]'
+                    : 'border-transparent text-[var(--ohun-text-muted)] hover:border-[var(--ohun-border)] hover:text-[var(--ohun-text)]'
                 }`}
               >
                 {t.nav.overview}
               </Link>
               <Link
                 href={getLocalizedHref('demo')}
-                className={`rounded-lg px-3 py-1.5 text-sm font-medium transition ${
+                className={`rounded-[2px] border px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.1em] transition ${
                   activePage === 'demo'
-                    ? 'bg-[var(--ohun-primary-soft)] text-[var(--ohun-primary)]'
-                    : 'text-[var(--ohun-text-muted)] hover:bg-[var(--ohun-surface-muted)] hover:text-[var(--ohun-text)]'
+                    ? 'border-[var(--ohun-primary)] bg-[var(--ohun-primary-soft)] text-[var(--ohun-primary)]'
+                    : 'border-transparent text-[var(--ohun-text-muted)] hover:border-[var(--ohun-border)] hover:text-[var(--ohun-text)]'
                 }`}
               >
                 {t.nav.demo}
@@ -88,7 +88,7 @@ export function OhunShell({ activePage, children }: OhunShellProps) {
 
             {/* FR / EN Switcher preserving active sub-route */}
             <div
-              className="inline-flex rounded-lg border border-[var(--ohun-border)] bg-[var(--ohun-surface)] p-0.5"
+              className="inline-flex rounded-[2px] border border-[var(--ohun-border-strong)] bg-[var(--ohun-surface)] p-0.5"
               role="group"
               aria-label="Language"
             >

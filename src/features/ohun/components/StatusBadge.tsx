@@ -4,11 +4,11 @@ export type BadgeTone = 'neutral' | 'primary' | 'accent' | 'success' | 'warning'
 
 const TONE_STYLES: Record<BadgeTone, string> = {
   neutral:
-    'border-[var(--ohun-border-strong)] bg-[var(--ohun-surface-muted)] text-[var(--ohun-text-muted)]',
+    'border-[var(--ohun-border-strong)] bg-[var(--ohun-surface)] text-[var(--ohun-text-muted)]',
   primary:
-    'border-transparent bg-[var(--ohun-primary-soft)] text-[var(--ohun-primary)]',
+    'border-[var(--ohun-primary)]/45 bg-[var(--ohun-surface)] text-[var(--ohun-primary)]',
   accent:
-    'border-[var(--ohun-accent)]/30 bg-[var(--ohun-accent-soft)] text-[var(--ohun-accent)]',
+    'border-[var(--ohun-accent)]/50 bg-[var(--ohun-surface)] text-[var(--ohun-accent)]',
   success:
     'border-[var(--ohun-success-border)] bg-[var(--ohun-success-bg)] text-[var(--ohun-success)]',
   warning:
@@ -30,7 +30,7 @@ export function StatusBadge({
 }) {
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-xs font-semibold leading-5 whitespace-nowrap ${TONE_STYLES[tone]} ${className}`}
+      className={`inline-flex items-center gap-1.5 rounded-[2px] border px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.08em] leading-4 whitespace-nowrap ${TONE_STYLES[tone]} ${className}`}
     >
       {children}
     </span>

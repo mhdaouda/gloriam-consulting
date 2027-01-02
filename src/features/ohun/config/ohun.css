@@ -1,38 +1,42 @@
-/* Scoped Ohun design system — isolated from Gloriam .theme-page overrides */
+/* Scoped Ohun design system — "Registre Patrimonial / Cabinet d'Archives" */
 .ohun-scope {
-  --ohun-bg: #F8F7F4;
-  --ohun-bg-subtle: #F1EFEA;
-  --ohun-surface: #FFFFFF;
-  --ohun-surface-muted: #F3F1EC;
-  --ohun-surface-hover: #ECE9E2;
-  --ohun-text: #1B201E;
-  --ohun-text-muted: #525B58;
-  --ohun-text-soft: #6C7572;
-  --ohun-border: #E2DDD3;
-  --ohun-border-strong: #C9C1B2;
-  --ohun-primary: #1F4E46;
-  --ohun-primary-hover: #173C36;
-  --ohun-primary-soft: rgba(31, 78, 70, 0.09);
-  --ohun-primary-contrast: #FFFFFF;
-  --ohun-accent: #9A7B4F;
-  --ohun-accent-hover: #82663F;
-  --ohun-accent-soft: rgba(154, 123, 79, 0.12);
-  --ohun-success: #1D6A4A;
-  --ohun-success-bg: #EBF5F0;
-  --ohun-success-border: #B9DEC9;
-  --ohun-warning: #8C5A16;
-  --ohun-warning-bg: #FBF4E7;
-  --ohun-warning-border: #E9D0A2;
-  --ohun-danger: #9B2C2C;
-  --ohun-danger-bg: #FCEEEF;
-  --ohun-danger-border: #E9BDBD;
-  --ohun-info: #27567B;
-  --ohun-info-bg: #EDF4F9;
-  --ohun-info-border: #BDD3E5;
-  --ohun-shadow: 0 1px 2px rgba(27, 32, 30, 0.04), 0 12px 32px -16px rgba(31, 78, 70, 0.12);
-  --ohun-shadow-lg: 0 24px 48px -20px rgba(27, 32, 30, 0.18);
+  --ohun-bg: #F3EEE4;
+  --ohun-bg-subtle: #EBE4D5;
+  --ohun-surface: #FAF7F0;
+  --ohun-surface-muted: #EFE9DD;
+  --ohun-surface-hover: #E7DFCF;
+  --ohun-text: #1E1B16;
+  --ohun-text-muted: #4F4A40;
+  --ohun-text-soft: #746C5E;
+  --ohun-border: #D8CEBC;
+  --ohun-border-strong: #B8AA92;
+  --ohun-primary: #1D4A3E;
+  --ohun-primary-hover: #15382F;
+  --ohun-primary-soft: rgba(29, 74, 62, 0.09);
+  --ohun-primary-contrast: #FAF7F0;
+  --ohun-accent: #8B663C;
+  --ohun-accent-hover: #6F5030;
+  --ohun-accent-soft: rgba(139, 102, 60, 0.12);
+  --ohun-seal-ink: #9A3B2C;
+  --ohun-success: #236B47;
+  --ohun-success-bg: #EDF3EA;
+  --ohun-success-border: #B8CEB2;
+  --ohun-warning: #8A5A17;
+  --ohun-warning-bg: #F7EEDD;
+  --ohun-warning-border: #DFC392;
+  --ohun-danger: #94332B;
+  --ohun-danger-bg: #F8EAE6;
+  --ohun-danger-border: #E1B5AC;
+  --ohun-info: #2F5468;
+  --ohun-info-bg: #EBF0F2;
+  --ohun-info-border: #B8C9D1;
+  --ohun-shadow: none;
+  --ohun-shadow-lg: 6px 6px 0 0 rgba(29, 74, 62, 0.08);
+  --ohun-stack-shadow: 4px 4px 0 0 var(--ohun-border);
+  --ohun-paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
 
   background-color: var(--ohun-bg);
+  background-image: var(--ohun-paper-grain);
   color: var(--ohun-text);
   font-family: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
   color-scheme: light;
@@ -40,37 +44,39 @@
 
 html.dark .ohun-scope,
 html[data-theme='dark'] .ohun-scope {
-  --ohun-bg: #0E1110;
-  --ohun-bg-subtle: #121615;
-  --ohun-surface: #151918;
-  --ohun-surface-muted: #1B201F;
-  --ohun-surface-hover: #222826;
-  --ohun-text: #F0F3F2;
-  --ohun-text-muted: #B6C0BC;
-  --ohun-text-soft: #8E9B96;
-  --ohun-border: #262E2C;
-  --ohun-border-strong: #37423F;
-  --ohun-primary: #6FA99E;
-  --ohun-primary-hover: #83B8AE;
-  --ohun-primary-soft: rgba(111, 169, 158, 0.14);
-  --ohun-primary-contrast: #0C1110;
-  --ohun-accent: #C4A574;
-  --ohun-accent-hover: #D4B98C;
-  --ohun-accent-soft: rgba(196, 165, 116, 0.15);
-  --ohun-success: #79C6A0;
+  --ohun-bg: #111412;
+  --ohun-bg-subtle: #161A17;
+  --ohun-surface: #1A1E1B;
+  --ohun-surface-muted: #202521;
+  --ohun-surface-hover: #272D28;
+  --ohun-text: #ECE6DA;
+  --ohun-text-muted: #B9B1A2;
+  --ohun-text-soft: #8E8779;
+  --ohun-border: #2B322C;
+  --ohun-border-strong: #444E46;
+  --ohun-primary: #8FC2B2;
+  --ohun-primary-hover: #A8D5C6;
+  --ohun-primary-soft: rgba(143, 194, 178, 0.13);
+  --ohun-primary-contrast: #0E1613;
+  --ohun-accent: #CFA978;
+  --ohun-accent-hover: #E0BE8F;
+  --ohun-accent-soft: rgba(207, 169, 120, 0.13);
+  --ohun-seal-ink: #DF7863;
+  --ohun-success: #8ACAA6;
   --ohun-success-bg: rgba(46, 125, 91, 0.2);
-  --ohun-success-border: rgba(121, 198, 160, 0.32);
-  --ohun-warning: #E5B96D;
+  --ohun-success-border: rgba(138, 202, 166, 0.3);
+  --ohun-warning: #E5BC74;
   --ohun-warning-bg: rgba(180, 120, 32, 0.2);
-  --ohun-warning-border: rgba(229, 185, 109, 0.32);
-  --ohun-danger: #E99696;
+  --ohun-warning-border: rgba(229, 188, 116, 0.3);
+  --ohun-danger: #EBA29B;
   --ohun-danger-bg: rgba(155, 44, 44, 0.22);
-  --ohun-danger-border: rgba(233, 150, 150, 0.34);
-  --ohun-info: #8BBCE0;
+  --ohun-danger-border: rgba(235, 162, 155, 0.32);
+  --ohun-info: #98C5DD;
   --ohun-info-bg: rgba(39, 86, 123, 0.24);
-  --ohun-info-border: rgba(139, 188, 224, 0.32);
-  --ohun-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 14px 36px -18px rgba(0, 0, 0, 0.55);
-  --ohun-shadow-lg: 0 28px 56px -22px rgba(0, 0, 0, 0.72);
+  --ohun-info-border: rgba(152, 197, 221, 0.3);
+  --ohun-shadow: none;
+  --ohun-shadow-lg: 6px 6px 0 0 rgba(0, 0, 0, 0.35);
+  --ohun-stack-shadow: 4px 4px 0 0 rgba(0, 0, 0, 0.45);
   color-scheme: dark;
 }
 
@@ -84,73 +90,208 @@ html[data-theme='dark'] .ohun-scope {
   font-variant-numeric: tabular-nums;
 }
 
-.ohun-card {
-  background-color: var(--ohun-surface);
-  border: 1px solid var(--ohun-border);
-  box-shadow: var(--ohun-shadow);
+.ohun-scope .ohun-mono {
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
 }
 
-.ohun-btn-primary {
+/* ── Surfaces: sharp paper sheets, offset stack shadow (no generic rounded SaaS cards) ── */
+.ohun-scope .ohun-card {
+  background-color: var(--ohun-surface);
+  border: 1px solid var(--ohun-border-strong);
+  border-radius: 2px;
+  box-shadow: var(--ohun-stack-shadow);
+}
+
+.ohun-scope .ohun-btn-primary {
   background-color: var(--ohun-primary);
   color: var(--ohun-primary-contrast);
+  border: 1px solid var(--ohun-primary);
+  border-radius: 2px;
   transition: background-color 150ms ease, transform 150ms ease, opacity 150ms ease;
 }
 
-.ohun-btn-primary:hover:not(:disabled) {
+.ohun-scope .ohun-btn-primary:hover:not(:disabled) {
   background-color: var(--ohun-primary-hover);
+  border-color: var(--ohun-primary-hover);
+  transform: translateY(-1px);
 }
 
-.ohun-btn-primary:disabled {
+.ohun-scope .ohun-btn-primary:disabled {
   opacity: 0.5;
   cursor: not-allowed;
 }
 
-.ohun-btn-secondary {
+.ohun-scope .ohun-btn-secondary {
   background-color: var(--ohun-surface);
   color: var(--ohun-text);
   border: 1px solid var(--ohun-border-strong);
+  border-radius: 2px;
   transition: background-color 150ms ease, border-color 150ms ease;
 }
 
-.ohun-btn-secondary:hover:not(:disabled) {
+.ohun-scope .ohun-btn-secondary:hover:not(:disabled) {
   background-color: var(--ohun-surface-muted);
   border-color: var(--ohun-primary);
 }
 
-.ohun-input {
+.ohun-scope .ohun-input {
   background-color: var(--ohun-surface);
   color: var(--ohun-text);
   border: 1px solid var(--ohun-border-strong);
+  border-radius: 2px;
   transition: border-color 150ms ease, box-shadow 150ms ease;
 }
 
-.ohun-input::placeholder {
+.ohun-scope .ohun-input::placeholder {
   color: var(--ohun-text-soft);
 }
 
-.ohun-input:focus {
+.ohun-scope .ohun-input:focus {
   outline: none;
   border-color: var(--ohun-primary);
-  box-shadow: 0 0 0 3px var(--ohun-primary-soft);
+  box-shadow: 2px 2px 0 0 var(--ohun-primary-soft);
 }
 
 .ohun-scope :is(a, button, input, select, textarea):focus-visible {
   outline: 2px solid var(--ohun-primary);
-  outline-offset: 2px;
+  outline-offset: 3px;
 }
 
+/* ── Signature editorial primitives ── */
 .ohun-paper-grid {
   background-image:
-    linear-gradient(to right, rgba(31, 78, 70, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(31, 78, 70, 0.04) 1px, transparent 1px);
-  background-size: 40px 40px;
+    linear-gradient(to right, rgba(29, 74, 62, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(29, 74, 62, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
 }
 
 html.dark .ohun-paper-grid,
 html[data-theme='dark'] .ohun-paper-grid {
   background-image:
-    linear-gradient(to right, rgba(111, 169, 158, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(111, 169, 158, 0.06) 1px, transparent 1px);
+    linear-gradient(to right, rgba(143, 194, 178, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(143, 194, 178, 0.05) 1px, transparent 1px);
+}
+
+/* Double hairline frame — notarial / certificate register */
+.ohun-double-frame {
+  border: 1px solid var(--ohun-border-strong);
+  box-shadow:
+    inset 0 0 0 4px var(--ohun-surface),
+    inset 0 0 0 5px var(--ohun-border);
+}
+
+/* Registration corner ticks */
+.ohun-corners {
+  position: relative;
+}
+
+.ohun-corners::before,
+.ohun-corners::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+.ohun-corners::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid var(--ohun-accent);
+  border-left: 2px solid var(--ohun-accent);
+}
+
+.ohun-corners::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 2px solid var(--ohun-accent);
+  border-right: 2px solid var(--ohun-accent);
+}
+
+/* Ledger vertical margin line */
+.ohun-ledger-margin {
+  background-image: linear-gradient(
+    to right,
+    transparent 31px,
+    rgba(154, 59, 44, 0.22) 31px,
+    rgba(154, 59, 44, 0.22) 32px,
+    transparent 32px
+  );
+}
+
+/* Open book spread with center spine */
+.ohun-book-spread {
+  background-color: var(--ohun-surface);
+  border: 1px solid var(--ohun-border-strong);
+  box-shadow: var(--ohun-shadow-lg);
+  background-image: linear-gradient(
+    to right,
+    transparent calc(50% - 28px),
+    rgba(30, 27, 22, 0.035) calc(50% - 4px),
+    rgba(30, 27, 22, 0.09) 50%,
+    rgba(30, 27, 22, 0.035) calc(50% + 4px),
+    transparent calc(50% + 28px)
+  );
+}
+
+html.dark .ohun-book-spread,
+html[data-theme='dark'] .ohun-book-spread {
+  background-image: linear-gradient(
+    to right,
+    transparent calc(50% - 28px),
+    rgba(0, 0, 0, 0.12) calc(50% - 4px),
+    rgba(0, 0, 0, 0.32) 50%,
+    rgba(0, 0, 0, 0.12) calc(50% + 4px),
+    transparent calc(50% + 28px)
+  );
+}
+
+@media (max-width: 767px) {
+  .ohun-book-spread {
+    background-image: none;
+  }
+}
+
+/* Ink stamp effect */
+.ohun-stamp-ink {
+  border: 1.5px solid var(--ohun-seal-ink) !important;
+  color: var(--ohun-seal-ink) !important;
+  background-color: transparent !important;
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.35);
+}
+
+/* Folder tabs */
+.ohun-folder-tab {
+  position: relative;
+  border: 1px solid transparent;
+  border-bottom-color: transparent;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.ohun-folder-tab-active {
+  background-color: var(--ohun-surface);
+  border-color: var(--ohun-border-strong);
+  color: var(--ohun-primary);
+  margin-bottom: -1px;
+  z-index: 1;
+}
+
+.ohun-folder-tab-active::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  right: -1px;
+  height: 2px;
+  background-color: var(--ohun-primary);
+}
+
+/* Dotted leader line between title & meta (ledger entry) */
+.ohun-leader {
+  flex: 1 1 16px;
+  min-width: 12px;
+  border-bottom: 1px dotted var(--ohun-border-strong);
+  transform: translateY(-3px);
 }
 
 @media (prefers-reduced-motion: reduce) {

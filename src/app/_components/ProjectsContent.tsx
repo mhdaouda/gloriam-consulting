@@ -76,50 +76,42 @@ export default function ProjectsContent() {
             viewport={{ once: true, margin: '-40px' }}
             className="container mx-auto mb-12 px-4"
           >
-            <article className="relative overflow-hidden rounded-3xl border border-[#1F4E46]/25 bg-[#F8F7F4] text-[#1C1E1D] shadow-lg dark:border-[#6FA99E]/30 dark:bg-[#151918] dark:text-[#F1F3F2]">
-              <div
-                className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#1F4E46]/10 blur-3xl dark:bg-[#6FA99E]/15"
-                aria-hidden
-              />
-              <div
-                className="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-[#9A7B4F]/15 blur-3xl dark:bg-[#C4A574]/15"
-                aria-hidden
-              />
+            <article className="relative overflow-hidden rounded-[2px] border border-[#B8AA92] bg-[#F3EEE4] p-1.5 text-[#1E1B16] shadow-[5px_5px_0_0_rgba(29,74,62,0.12)] dark:border-[#444E46] dark:bg-[#151916] dark:text-[#ECE6DA]">
+              <div className="pointer-events-none absolute inset-2 border border-[#D8CEBC] dark:border-[#2B322C]" aria-hidden />
 
               <div className="relative grid gap-8 p-8 md:p-10 lg:grid-cols-12 lg:items-center">
                 <div className="lg:col-span-7">
-                  <div className="mb-4 flex flex-wrap items-center gap-2.5">
-                    <span className="inline-flex items-center gap-2 rounded-full bg-[#1F4E46] px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-white dark:bg-[#6FA99E] dark:text-[#0E1110]">
-                      <FaBalanceScale className="h-3.5 w-3.5" aria-hidden />
+                  <div className="mb-5 flex flex-wrap items-center gap-2.5">
+                    <span className="inline-flex items-center gap-2 rounded-[2px] border border-[#1D4A3E] bg-[#1D4A3E] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#FAF7F0]">
+                      <FaBalanceScale className="h-3 w-3" aria-hidden />
                       {ohunFeatured.badge}
                     </span>
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-[#9A7B4F]/40 bg-[#9A7B4F]/10 px-3 py-1 text-xs font-semibold text-[#7A5E35] dark:border-[#C4A574]/40 dark:bg-[#C4A574]/15 dark:text-[#E2C89D]">
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#9A7B4F] dark:bg-[#C4A574]" />
+                    <span className="inline-flex items-center gap-2 rounded-[2px] border border-[#8B663C]/50 bg-transparent px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-[#8B663C] dark:border-[#CFA978]/40 dark:text-[#CFA978]">
                       {ohunFeatured.status}
                     </span>
                   </div>
 
-                  <h2 className="font-display text-4xl font-semibold tracking-tight text-[#1F4E46] dark:text-[#F1F3F2] md:text-5xl">
+                  <h2 className="font-display text-5xl font-semibold leading-none tracking-tight text-[#1D4A3E] dark:text-[#ECE6DA] md:text-6xl">
                     {ohunFeatured.title}
                   </h2>
-                  <p className="mt-2 font-display text-xl italic text-[#7A5E35] dark:text-[#C4A574]">
+                  <p className="mt-3 font-display text-xl italic text-[#8B663C] dark:text-[#CFA978] md:text-2xl">
                     {ohunFeatured.subtitle}
                   </p>
-                  <p className="mt-4 max-w-2xl leading-relaxed text-[#4A5250] dark:text-[#B9C2BF]">
+                  <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#4F4A40] dark:text-[#B9B1A2] md:text-base">
                     {ohunFeatured.description}
                   </p>
 
                   <div className="mt-7 flex flex-wrap items-center gap-3">
                     <Link
                       href={`/${locale}/ohun/`}
-                      className="inline-flex items-center gap-2 rounded-xl bg-[#1F4E46] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#173B35] dark:bg-[#6FA99E] dark:text-[#0E1110] dark:hover:bg-[#82B9AF]"
+                      className="inline-flex items-center gap-2 rounded-[2px] border border-[#1D4A3E] bg-[#1D4A3E] px-6 py-3 text-sm font-semibold text-[#FAF7F0] transition hover:bg-[#15382F] dark:border-[#8FC2B2] dark:bg-[#8FC2B2] dark:text-[#0E1613]"
                     >
                       {ohunFeatured.primaryCta}
                       <FaArrowRight className="h-3.5 w-3.5" aria-hidden />
                     </Link>
                     <Link
                       href={`/${locale}/ohun/demo/`}
-                      className="inline-flex items-center gap-2 rounded-xl border border-[#1F4E46]/30 bg-white px-6 py-3 text-sm font-semibold text-[#1F4E46] transition hover:bg-[#EFECE6] dark:border-[#6FA99E]/40 dark:bg-[#0E1110] dark:text-[#9FD0C6] dark:hover:bg-[#1C2220]"
+                      className="inline-flex items-center gap-2 rounded-[2px] border border-[#B8AA92] bg-[#FAF7F0] px-6 py-3 text-sm font-semibold text-[#1E1B16] transition hover:border-[#1D4A3E] dark:border-[#444E46] dark:bg-[#1A1E1B] dark:text-[#ECE6DA]"
                     >
                       <FaPlay className="h-3 w-3" aria-hidden />
                       {ohunFeatured.secondaryCta}
@@ -128,14 +120,13 @@ export default function ProjectsContent() {
                 </div>
 
                 <div className="lg:col-span-5">
-                  <div className="rounded-2xl border border-[#E5E0D6] bg-white/90 p-6 shadow-sm dark:border-[#2A312F] dark:bg-[#0E1110]/80">
-                    <ul className="space-y-3.5">
+                  <div className="border border-[#B8AA92] bg-[#FAF7F0] p-6 dark:border-[#444E46] dark:bg-[#1A1E1B]">
+                    <ul className="divide-y divide-dashed divide-[#D8CEBC] dark:divide-[#2B322C]">
                       {ohunFeatured.highlights.map((item, idx) => (
-                        <li key={idx} className="flex items-start gap-3 text-sm text-[#2F3634] dark:text-[#D7DFDC]">
-                          <FaCheckCircle
-                            className="mt-0.5 h-4 w-4 shrink-0 text-[#1F4E46] dark:text-[#6FA99E]"
-                            aria-hidden
-                          />
+                        <li key={idx} className="flex items-baseline gap-3 py-3 text-sm first:pt-0 last:pb-0 text-[#2F3634] dark:text-[#D7DFDC]">
+                          <span className="font-display text-lg font-semibold italic text-[#8B663C]">
+                            {['I', 'II', 'III', 'IV'][idx] ?? idx + 1}.
+                          </span>
                           <span>{item}</span>
                         </li>
                       ))}
